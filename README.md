@@ -34,11 +34,11 @@ Herramientas con las que he trabajado así: Next.js, TypeScript, Supabase, Verce
 |---|---|---|
 | **Reportes Pyme** | Informes financieros para pymes: conecta el banco y agrupa los gastos. En desarrollo. | código privado |
 | **Bots de WhatsApp** | Atención y pedidos automáticos para tiendas, montados con n8n | — |
-| **DevPath DAW** | Mis apuntes de clase publicados como web | [Web](https://devpath-daw.vercel.app) · [Código](https://github.com/Juansint/devpath-daw) |
+| **DevPath DAW** | Mis apuntes de clase publicados como web | [Web](https://devpath-daw.vercel.app) · [Código](https://github.com/carldomgz/devpath-daw) |
 | **Vendor Portal** | Gestión de proveedores con inicio de sesión | [Demo](https://jst-vendor-system.vercel.app/) |
-| **Pig Game** | Juego de dados en JavaScript | [Demo](https://pig-game-three-sandy.vercel.app/) · [Código](https://github.com/Juansint/PIG-GAME) |
-| **Tutor** | Landing responsive de una plataforma de cursos | [Demo](https://tutor-website-weld-xi.vercel.app/) · [Código](https://github.com/Juansint/tutor-website) |
-| **Leno** | Landing responsive de una app de productividad | [Demo](https://leno-sigma.vercel.app/) · [Código](https://github.com/Juansint/Leno) |
+| **Pig Game** | Juego de dados en JavaScript | [Demo](https://pig-game-three-sandy.vercel.app/) · [Código](https://github.com/carldomgz/PIG-GAME) |
+| **Tutor** | Landing responsive de una plataforma de cursos | [Demo](https://tutor-website-weld-xi.vercel.app/) · [Código](https://github.com/carldomgz/tutor-website) |
+| **Leno** | Landing responsive de una app de productividad | [Demo](https://leno-sigma.vercel.app/) · [Código](https://github.com/carldomgz/Leno) |
 
 ---
 
