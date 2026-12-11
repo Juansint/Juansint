@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="60" viewBox="0 0 1200 60" aria-hidden="true">
+<defs><radialGradient id="g"><stop offset="0" stop-color="#3E6BFC" stop-opacity=".45"/><stop offset="1" stop-color="#3E6BFC" stop-opacity="0"/></radialGradient>
+<style>@keyframes l{0%{opacity:.6}10%{opacity:1}18%{opacity:.75}28%{opacity:.95}48%,100%{opacity:.6}}.p{animation:l 2.4s ease-out infinite}@media (prefers-reduced-motion:reduce){.p{animation:none}}</style>
+<clipPath id="c"><rect width="1200" height="60" rx="14"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="1200" height="60" fill="#0B0D12"/><ellipse class="p" cx="600" cy="60" rx="520" ry="60" fill="url(#g)"/>
+</g></svg>
