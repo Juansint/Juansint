@@ -1,10 +1,12 @@
-## Hola, soy Juan Carlos
+<img src="assets/hero.svg" width="100%" alt="Juan Carlos Domínguez — estudiante de 1º de DAW en Madrid. Busco prácticas, remoto o híbrido."/>
 
-Estudio **1º de Desarrollo de Aplicaciones Web (DAW)** en Madrid. Antes de empezar ya construía herramientas para negocios; ahora estoy aprendiendo a escribir yo mismo el código que hay detrás.
+<p align="center">
+<a href="https://www.linkedin.com/in/juanc-dominguez">LinkedIn</a> ·
+<a href="mailto:carldominguez@jst-commerce.com">Email</a> ·
+<a href="https://devpath-daw.vercel.app">Mis apuntes de DAW</a>
+</p>
 
-Busco **prácticas** en desarrollo web (Madrid, remoto o híbrido).
-
-[LinkedIn](https://www.linkedin.com/in/juanc-dominguez) · [Email](mailto:carldominguez@jst-commerce.com) · [Mis apuntes de DAW](https://devpath-daw.vercel.app)
+Estudio **1º de Desarrollo de Aplicaciones Web (DAW)** en Madrid y busco prácticas en desarrollo web.
 
 ---
 
@@ -40,4 +42,6 @@ Herramientas con las que he trabajado así: Next.js, TypeScript, Supabase, Verce
 
 ---
 
-Español nativo · Inglés C1
+<p align="center">Español nativo · Inglés C1</p>
+
+<img src="assets/footer.svg" width="100%" alt=""/>
