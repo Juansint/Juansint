@@ -19,14 +19,11 @@ text{font-family:M,Montserrat,Arial,Helvetica,sans-serif}
 <rect width="1200" height="400" fill="#0B0D12"/>
 <circle class="glow" cx="1050" cy="40" r="300" fill="url(#g)"/>
 <circle class="glow glow2" cx="80" cy="420" r="260" fill="url(#g2)"/>
-<circle cx="78" cy="82" r="7" fill="#3E6BFC" filter="url(#halo)"/>
-<circle cx="78" cy="82" r="5" fill="#3E6BFC"/>
-<text x="96" y="88" font-size="17" font-weight="600" letter-spacing="3.5" fill="#B4BDCC">ESTUDIANTE DE DAW · MADRID</text>
+<text x="72" y="88" font-size="17" font-weight="600" letter-spacing="3.5" fill="#B4BDCC">ESTUDIANTE DE DAW · MADRID</text>
 <text x="68" y="190" font-size="96" font-weight="800" letter-spacing="-3" fill="#FFFFFF">Carlos</text>
 <text x="72" y="248" font-size="25" font-weight="400" fill="#C9D2E3">Construyo herramientas para negocios y ahora</text>
 <text x="72" y="282" font-size="25" font-weight="400" fill="#C9D2E3">aprendo a escribir yo mismo el código que hay detrás.</text>
-<rect x="72" y="318" width="372" height="46" rx="23" fill="#111522" stroke="#3A4357"/>
-<circle cx="98" cy="341" r="5" fill="#6EE7A0"/>
-<text x="114" y="347" font-size="17" font-weight="600" fill="#E8EDF5">Busco prácticas · remoto o híbrido</text>
+<rect x="72" y="318" width="350" height="46" rx="23" fill="#111522" stroke="#3A4357"/>
+<text x="94" y="347" font-size="17" font-weight="600" fill="#E8EDF5">Busco prácticas · remoto o híbrido</text>
 </g>
 </svg>

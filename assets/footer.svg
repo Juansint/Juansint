@@ -3,4 +3,4 @@
 <style>@keyframes l{0%{opacity:.6}10%{opacity:1}18%{opacity:.75}28%{opacity:.95}48%,100%{opacity:.6}}.p{animation:l 2.4s ease-out infinite}@media (prefers-reduced-motion:reduce){.p{animation:none}}</style>
 <clipPath id="c"><rect width="1200" height="60" rx="14"/></clipPath></defs>
 <g clip-path="url(#c)"><rect width="1200" height="60" fill="#0B0D12"/><ellipse class="p" cx="600" cy="60" rx="520" ry="60" fill="url(#g)"/>
-<circle cx="600" cy="30" r="5" fill="#3E6BFC"/></g></svg>
+</g></svg>
