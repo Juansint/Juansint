@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Juan Carlos Domínguez — estudiante de 1º de DAW en Madrid. Busco prácticas, remoto o híbrido."/>
+<img src="assets/hero.svg" width="100%" alt="Carlos Domínguez — estudiante de 1º de DAW en Madrid. Busco prácticas, remoto o híbrido."/>
 
 <p align="center">
 <a href="https://www.linkedin.com/in/juanc-dominguez">LinkedIn</a> ·
